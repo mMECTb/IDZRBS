@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>API Client</title>
+    <style>
+        body { font-family: monospace; padding: 20px; background: #121212; color: #ffffff; }
+        .section { border: 1px solid #444; padding: 15px; margin-bottom: 20px; }
+        input, button { padding: 5px; margin: 5px 0; background: #333; color: #fff; border: 1px solid #555; }
+        button { cursor: pointer; }
+        button:hover { background: #555; }
+        a { color: #58a6ff; }
+        ul { list-style-type: square; }
+    </style>
+</head>
+<body>
+    <div class="section">
+        <h2>GitHub API</h2>
+        <input type="text" id="gh-username" placeholder="Введіть GitHub Username">
+        <button onclick="getGitHubRepos()">Отримати репозиторії</button>
+        <div id="gh-repos"></div>
+        <div id="gh-details"></div>
+    </div>
+
+    <div class="section">
+        <h2>Wargaming API (World of Tanks EU)</h2>
+        <input type="text" id="wg-appid" placeholder="WG application_id">
+        <input type="text" id="wg-nickname" placeholder="WoT Nickname">
+        <button onclick="getWgStats()">Отримати статистику гравця</button>
+        <div id="wg-stats"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
